@@ -38,7 +38,7 @@ See the [v3 migration guide](docs/migration-v3.md) when upgrading from v2.
 
 ## Development
 
-Use Node 26 and pnpm 12.15.0 (pinned in `package.json`) with the committed
+Use Node 26 and the pnpm version pinned in `package.json` with the committed
 `pnpm-lock.yaml`:
 
 ```sh
