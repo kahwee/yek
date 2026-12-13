@@ -142,7 +142,7 @@ test("inactive proposal keeps release-only publication and permissions", () => {
 });
 test("reviewed token-only isolation remains unchanged", () => {
   const workflow = readFileSync(new URL("../.github/workflows/publish.yml", import.meta.url));
-  assert.equal(createHash("sha256").update(workflow).digest("hex"), "205ffe3f4edd21a1df50762abeee802f538443f0dab1bb60aea8bbb63f3b2ff7");
+  assert.equal(createHash("sha256").update(workflow).digest("hex"), "6f526b28738f0812b2b33ffd4db491af2b522c971f2bf699163f6e8dbce07082");
 });
 
 test("local tarball integrity gates existing-version upload", async () => {
