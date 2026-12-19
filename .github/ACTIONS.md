@@ -15,8 +15,8 @@ The workflow has read-only contents access and cancels superseded CI runs.
 | Action | Release | Commit |
 | --- | --- | --- |
 | [actions/checkout](https://github.com/actions/checkout/releases/tag/v7.0.1) | v7.0.1 | `3d3c42e5aac5ba805825da76410c181273ba90b1` |
-| [actions/setup-node](https://github.com/actions/setup-node/releases/tag/v7.1.0) | v7.1.0 | `949feb2413d6458794dcd2491c4babbbce0c15c1` |
-| [pnpm/action-setup](https://github.com/pnpm/action-setup/releases/tag/v6.1.0) | v6.1.0 | `ea17c68df8912ef543352723c149a84f56e3d413` |
+| [actions/setup-node](https://github.com/actions/setup-node/releases/tag/v7.2.0) | v7.2.0 | `8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce` |
+| [pnpm/action-setup](https://github.com/pnpm/action-setup/releases/tag/v6.1.1) | v6.1.1 | `73e46992e05b19abd31f2f3c20e0e7370d762115` |
 
 [Dependabot](dependabot.yml) checks Actions weekly. Verify upstream release
 commits and runner requirements before updating pins. Preserve permissions,
